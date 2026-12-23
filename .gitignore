@@ -1,0 +1,22 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+.env.*
+data/
+demo-output/
+*.log
+*.app/
+.pytest_cache/
+
+.build/
+
+# Local account files and manually exported research must stay private.
+/state.json
+/providers.json
+/data_sources.json
+/sec-cache/
+/exports/
+/releases/
